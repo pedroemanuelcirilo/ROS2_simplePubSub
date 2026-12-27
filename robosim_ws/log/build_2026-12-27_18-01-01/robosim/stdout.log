@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating robosim.egg-info
+writing robosim.egg-info/PKG-INFO
+writing dependency_links to robosim.egg-info/dependency_links.txt
+writing requirements to robosim.egg-info/requires.txt
+writing top-level names to robosim.egg-info/top_level.txt
+writing manifest file 'robosim.egg-info/SOURCES.txt'
+reading manifest file 'robosim.egg-info/SOURCES.txt'
+writing manifest file 'robosim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/python3.12/site-packages/robosim.egg-link (link to .)
+
+Installed /home/pedrocirilo/ROS2/robosim_ws/build/robosim
+running symlink_data
+creating /home/pedrocirilo/ROS2/robosim_ws/install/robosim/share/ament_index
+creating /home/pedrocirilo/ROS2/robosim_ws/install/robosim/share/ament_index/resource_index
+creating /home/pedrocirilo/ROS2/robosim_ws/install/robosim/share/ament_index/resource_index/packages
+symbolically linking /home/pedrocirilo/ROS2/robosim_ws/build/robosim/resource/robosim -> /home/pedrocirilo/ROS2/robosim_ws/install/robosim/share/ament_index/resource_index/packages
+symbolically linking /home/pedrocirilo/ROS2/robosim_ws/build/robosim/package.xml -> /home/pedrocirilo/ROS2/robosim_ws/install/robosim/share/robosim

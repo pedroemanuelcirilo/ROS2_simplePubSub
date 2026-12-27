@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing robosim.egg-info/PKG-INFO
+writing dependency_links to robosim.egg-info/dependency_links.txt
+writing entry points to robosim.egg-info/entry_points.txt
+writing requirements to robosim.egg-info/requires.txt
+writing top-level names to robosim.egg-info/top_level.txt
+reading manifest file 'robosim.egg-info/SOURCES.txt'
+writing manifest file 'robosim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/python3.12/site-packages/robosim.egg-link (link to .)
+Installing controlador script to /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/robosim
+Installing robosim_no script to /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/robosim
+
+Installed /home/pedrocirilo/ROS2/robosim_ws/build/robosim
+running symlink_data
