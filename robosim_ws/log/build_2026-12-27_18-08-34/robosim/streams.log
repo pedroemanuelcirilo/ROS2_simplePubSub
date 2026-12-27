@@ -1,0 +1,18 @@
+[0.681s] Invoking command in '/home/pedrocirilo/ROS2/robosim_ws/build/robosim': PYTHONPATH=/home/pedrocirilo/ROS2/robosim_ws/build/robosim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pedrocirilo/ROS2/robosim_ws/build/robosim/build --no-deps symlink_data
+[0.868s] running develop
+[0.974s] running egg_info
+[0.985s] writing robosim.egg-info/PKG-INFO
+[0.985s] writing dependency_links to robosim.egg-info/dependency_links.txt
+[0.985s] writing entry points to robosim.egg-info/entry_points.txt
+[0.985s] writing requirements to robosim.egg-info/requires.txt
+[0.985s] writing top-level names to robosim.egg-info/top_level.txt
+[1.007s] reading manifest file 'robosim.egg-info/SOURCES.txt'
+[1.007s] writing manifest file 'robosim.egg-info/SOURCES.txt'
+[1.019s] running build_ext
+[1.019s] Creating /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/python3.12/site-packages/robosim.egg-link (link to .)
+[1.019s] Installing controlador script to /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/robosim
+[1.019s] Installing robosim_no script to /home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/robosim
+[1.019s] 
+[1.020s] Installed /home/pedrocirilo/ROS2/robosim_ws/build/robosim
+[1.020s] running symlink_data
+[1.043s] Invoked command in '/home/pedrocirilo/ROS2/robosim_ws/build/robosim' returned '0': PYTHONPATH=/home/pedrocirilo/ROS2/robosim_ws/build/robosim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pedrocirilo/ROS2/robosim_ws/install/robosim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pedrocirilo/ROS2/robosim_ws/build/robosim/build --no-deps symlink_data
