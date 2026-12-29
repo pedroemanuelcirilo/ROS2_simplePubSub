@@ -1,3 +1,0 @@
-[console_scripts]
-controlador = robosim.controlador:main
-robosim_no = robosim.robosim_no:main
